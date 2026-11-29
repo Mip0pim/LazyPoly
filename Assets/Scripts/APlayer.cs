@@ -19,7 +19,7 @@ public class APlayer : MonoBehaviour, IPlayer
     public int xp = 500;
     public int level = 1;
     public int xpToLevelUp = 100;
-    public int bote = 0;
+    
     private float mult = 1f;
     //casillas especiales
     public bool estaEnCarcel = false;
@@ -140,13 +140,21 @@ public class APlayer : MonoBehaviour, IPlayer
                 {
                     ManagerTurnos mt = GameObject.FindWithTag("ManagerTurnos").GetComponent<ManagerTurnos>();
 
-                    mt.players[casilla.jugadorQuePertenece].xp += casilla.valorVenta;
-
+                    //mt.players[casilla.jugadorQuePertenece].xp += casilla.valorVenta;
+                    mt.players[casilla.jugadorQuePertenece].StartCoroutine(SumarXP(casilla.valorVenta));
                     yield return StartCoroutine(SumarXP(-casilla.valorVenta));
                 }
             }
             else
             {
+                if (casilla.jugadorQuePertenece != playerId && casilla.jugadorQuePertenece != -1)
+                {
+                    ManagerTurnos mt = GameObject.FindWithTag("ManagerTurnos").GetComponent<ManagerTurnos>();
+
+                    //mt.players[casilla.jugadorQuePertenece].xp += casilla.valorVenta;
+                    mt.players[casilla.jugadorQuePertenece].StartCoroutine(SumarXP(casilla.valorVenta));
+                    yield return StartCoroutine(SumarXP(-casilla.valorVenta));
+                }
                 Debug.Log("Jugador no tiene suficiente nivel para comprar");
             }
         }
@@ -178,8 +186,9 @@ public class APlayer : MonoBehaviour, IPlayer
 
     public void GanarBote()
     {
-        StartCoroutine(SumarXP(bote));
-        bote = 0;
+        ManagerTurnos mt = GameObject.FindWithTag("ManagerTurnos").GetComponent<ManagerTurnos>();
+        StartCoroutine(SumarXP(mt.bote));
+        mt.bote = 0;
         Debug.Log(playerName + " ha ganado el bote y ahora tiene " + xp + " de XP");
     }
 
@@ -254,6 +263,7 @@ public class APlayer : MonoBehaviour, IPlayer
     {
         mult = 1f;//reinicia mult
         miturno = false;
+        tablero[miCasilla].Recolocar();
         //transform.localScale = Vector3.one * prevScale;// recupera tamaño
     }
 
@@ -266,6 +276,7 @@ public class APlayer : MonoBehaviour, IPlayer
 
     public IEnumerator RobarCartaSuerte()
     {
+        ManagerTurnos mt = GameObject.FindWithTag("ManagerTurnos").GetComponent<ManagerTurnos>();
         Carta cartaSuerte2 = GameObject.FindWithTag("CartaSuerteBD")?.GetComponent<CartasSuerte>().GetNextCard();
         if (cartaSuerte == null)
         {
@@ -289,6 +300,7 @@ public class APlayer : MonoBehaviour, IPlayer
         if (cartaSuerte2.tipoDeCarta == TipoCartaSuerte.GanaOPierdeXP)
         {
             Debug.Log("Carta suerte: gana xp: " + cartaSuerte2.valor);
+            if (cartaSuerte2.valor < 0) mt.bote += -cartaSuerte2.valor;
             yield return StartCoroutine(SumarXP(cartaSuerte2.valor));
         }
         if (cartaSuerte2.tipoDeCarta == TipoCartaSuerte.VeInicio)
@@ -305,6 +317,7 @@ public class APlayer : MonoBehaviour, IPlayer
             }
             else
             {
+                mt.bote += -cartaSuerte2.valor;
                 yield return StartCoroutine(SumarXP(-cartaSuerte2.valor));
             }
         }

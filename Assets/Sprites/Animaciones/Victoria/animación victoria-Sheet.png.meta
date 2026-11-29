@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -75,7 +75,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -105,7 +105,7 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 9145
+        width: 155
         height: 129
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -121,11 +121,1287 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_1"
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b8e5ce5b8284c44ba6f093bd12123ba
+      internalID: 84756594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_2"
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8247e63df5fee64458ee61a38f89db24
+      internalID: 1027682158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_3"
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fce2aaf8a5dd994aabf6ac045a6f6b8
+      internalID: 1403562039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_4"
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3d5d5482b67f0f4c9cf0613352f4ed7
+      internalID: -1912318706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_5"
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf2f44d713661b9459a149fe972ddb33
+      internalID: -995378651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_6"
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 146d2ef64816af24f8d59260e42db1c4
+      internalID: -901213380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_7"
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e6b96460cee23541950c494143f1545
+      internalID: 50401219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_8"
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46e73fcd1840a6a43b73009010534f73
+      internalID: -1198736581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_9"
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbe69fa71d3d7aa468df8a4636720ead
+      internalID: -722660427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_10"
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01c52e19e07c65441b3b0e98bc0a0635
+      internalID: -1337525312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_11"
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 681156d0533c4ae4886fb87503b7f030
+      internalID: -1260709125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_12"
+      rect:
+        serializedVersion: 2
+        x: 1860
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30eae7adcd7098245922d5a6e98c2edc
+      internalID: -1003824452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_13"
+      rect:
+        serializedVersion: 2
+        x: 2015
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db92d8cdda6dcb14b926cdc1dbdbf12f
+      internalID: -632792946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_14"
+      rect:
+        serializedVersion: 2
+        x: 2170
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5fea093d363b8e4295c7afb9d69a02f
+      internalID: 1995685869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_15"
+      rect:
+        serializedVersion: 2
+        x: 2325
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef955ed9d0344584a8de6e16f925722a
+      internalID: -1019418178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_16"
+      rect:
+        serializedVersion: 2
+        x: 2480
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be9dc8b1a8089324f8e1955d42854527
+      internalID: 1663364082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_17"
+      rect:
+        serializedVersion: 2
+        x: 2635
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79c31b9651a8f8e43844987d9b5a2c61
+      internalID: 174219864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_18"
+      rect:
+        serializedVersion: 2
+        x: 2790
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e10ffc21c23802145bd888f589cb252e
+      internalID: 1307258931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_19"
+      rect:
+        serializedVersion: 2
+        x: 2945
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 351cbb585dad8e948973146232b8d020
+      internalID: 1575257049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_20"
+      rect:
+        serializedVersion: 2
+        x: 3100
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a005afe8ad0a5b43b9ad11bf3875f7b
+      internalID: -467167456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_21"
+      rect:
+        serializedVersion: 2
+        x: 3255
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7f315711519f154aa58a7e9661ab7c5
+      internalID: 860972753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_22"
+      rect:
+        serializedVersion: 2
+        x: 3410
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37558e2a61ca1b04a944e4fb8fb8b191
+      internalID: -1642420717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_23"
+      rect:
+        serializedVersion: 2
+        x: 3565
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b160d8443740e214d9ac51c3bf50aac0
+      internalID: -1063163946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_24"
+      rect:
+        serializedVersion: 2
+        x: 3720
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec24d83741afdca43b1ba575816da712
+      internalID: -964820435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_25"
+      rect:
+        serializedVersion: 2
+        x: 3875
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 202202da3db80c2418fb18ca49ed4afb
+      internalID: -799224784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_26"
+      rect:
+        serializedVersion: 2
+        x: 4030
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0c0de7d41f295a4bb1e98a944402485
+      internalID: -1641862071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_27"
+      rect:
+        serializedVersion: 2
+        x: 4185
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2c3055cbb52b3242903deb7abd00643
+      internalID: 2010514212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_28"
+      rect:
+        serializedVersion: 2
+        x: 4340
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fd37201e6f41b84586dcdb6afa867c9
+      internalID: 854934968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_29"
+      rect:
+        serializedVersion: 2
+        x: 4495
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60dc649f7dd8c14408312de14a2e22f1
+      internalID: -153687515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_30"
+      rect:
+        serializedVersion: 2
+        x: 4650
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52151987fc372b8439fbf70527b1daad
+      internalID: 400823155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_31"
+      rect:
+        serializedVersion: 2
+        x: 4805
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34a11d7109e3407418b97711f23637be
+      internalID: -538340179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_32"
+      rect:
+        serializedVersion: 2
+        x: 4960
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fbc99fdf91cb6f4d96d93c1d419a909
+      internalID: 192028040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_33"
+      rect:
+        serializedVersion: 2
+        x: 5115
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c63a6ac1ef74b294a9c6c577d26fcd73
+      internalID: 1571126317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_34"
+      rect:
+        serializedVersion: 2
+        x: 5270
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cb9c26bbb214e1428f3cc618885175e
+      internalID: 1057512965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_35"
+      rect:
+        serializedVersion: 2
+        x: 5425
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 145f0164463073d4bbf258795909e705
+      internalID: -448017341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_36"
+      rect:
+        serializedVersion: 2
+        x: 5580
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0ce45f3f665e2c42a63ca025868f881
+      internalID: -1657321996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_37"
+      rect:
+        serializedVersion: 2
+        x: 5735
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f81410afa5793e84c8d98adf6edc2c9c
+      internalID: -1158816941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_38"
+      rect:
+        serializedVersion: 2
+        x: 5890
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be16b6ac0624516489e8f248409cb874
+      internalID: 438444699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_39"
+      rect:
+        serializedVersion: 2
+        x: 6045
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccca6708d4add4d44923e18fce1d1030
+      internalID: -694012839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_40"
+      rect:
+        serializedVersion: 2
+        x: 6200
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c447214781cb7ef44a38f913d440bd17
+      internalID: 1463727965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_41"
+      rect:
+        serializedVersion: 2
+        x: 6355
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2cc76367c5e2d44fa4104a6bfe4099c
+      internalID: 218432704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_42"
+      rect:
+        serializedVersion: 2
+        x: 6510
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f09cfa47e2fa8474ca6127a9e85b20ba
+      internalID: -973383569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_43"
+      rect:
+        serializedVersion: 2
+        x: 6665
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6defaf098a63ec6459b44d792903bec2
+      internalID: -1040480387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_44"
+      rect:
+        serializedVersion: 2
+        x: 6820
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d66888affb5afac4ca696781cb084ba3
+      internalID: 611290326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_45"
+      rect:
+        serializedVersion: 2
+        x: 6975
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5afc6b4c0a9b0034380f798485c4069d
+      internalID: 460661678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_46"
+      rect:
+        serializedVersion: 2
+        x: 7130
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 487ce599068b8a944a10bd29c288d302
+      internalID: -1444909364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_47"
+      rect:
+        serializedVersion: 2
+        x: 7285
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e64ddf7fe1e9f02408eceed5414954a0
+      internalID: -1324783268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_48"
+      rect:
+        serializedVersion: 2
+        x: 7440
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 944ba827245323a45a45166d4f37dc6f
+      internalID: -1322643294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_49"
+      rect:
+        serializedVersion: 2
+        x: 7595
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a73efaf050098849a1c2f99a4539b2b
+      internalID: 843825807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_50"
+      rect:
+        serializedVersion: 2
+        x: 7750
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb0b3d4a3fb61f3458092a54a84e66f5
+      internalID: 510987855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_51"
+      rect:
+        serializedVersion: 2
+        x: 7905
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bffe42ccababd7429ec276d793b3c31
+      internalID: -261421566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_52"
+      rect:
+        serializedVersion: 2
+        x: 8060
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2c6a4ba09e714349aaf1969baac19d4
+      internalID: 562949911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_53"
+      rect:
+        serializedVersion: 2
+        x: 8215
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7d63576133021d41acce6226e58971b
+      internalID: 573945651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_54"
+      rect:
+        serializedVersion: 2
+        x: 8370
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0178a402dda1d64597a2fc0f1b1fe2a
+      internalID: -130814685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_55"
+      rect:
+        serializedVersion: 2
+        x: 8525
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ebf399384c7e3f4cae272fe3aad6895
+      internalID: 2054332874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_56"
+      rect:
+        serializedVersion: 2
+        x: 8680
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5c26d15bf5266a4b8bd6891fad6ade6
+      internalID: -54923256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_57"
+      rect:
+        serializedVersion: 2
+        x: 8835
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad6848d68bbef9a429172df462e88ecd
+      internalID: -88159402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n victoria-Sheet_58"
+      rect:
+        serializedVersion: 2
+        x: 8990
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81181323c8df01843a747f537b55a654
+      internalID: -355508244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 64ce75439306358418af5de713babf9e
     internalID: 0
     vertices: []
     indices: 
@@ -136,6 +1412,64 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       "animaci\xF3n victoria-Sheet_0": -612761296271203304
+      "animaci\xF3n victoria-Sheet_1": 84756594
+      "animaci\xF3n victoria-Sheet_10": -1337525312
+      "animaci\xF3n victoria-Sheet_11": -1260709125
+      "animaci\xF3n victoria-Sheet_12": -1003824452
+      "animaci\xF3n victoria-Sheet_13": -632792946
+      "animaci\xF3n victoria-Sheet_14": 1995685869
+      "animaci\xF3n victoria-Sheet_15": -1019418178
+      "animaci\xF3n victoria-Sheet_16": 1663364082
+      "animaci\xF3n victoria-Sheet_17": 174219864
+      "animaci\xF3n victoria-Sheet_18": 1307258931
+      "animaci\xF3n victoria-Sheet_19": 1575257049
+      "animaci\xF3n victoria-Sheet_2": 1027682158
+      "animaci\xF3n victoria-Sheet_20": -467167456
+      "animaci\xF3n victoria-Sheet_21": 860972753
+      "animaci\xF3n victoria-Sheet_22": -1642420717
+      "animaci\xF3n victoria-Sheet_23": -1063163946
+      "animaci\xF3n victoria-Sheet_24": -964820435
+      "animaci\xF3n victoria-Sheet_25": -799224784
+      "animaci\xF3n victoria-Sheet_26": -1641862071
+      "animaci\xF3n victoria-Sheet_27": 2010514212
+      "animaci\xF3n victoria-Sheet_28": 854934968
+      "animaci\xF3n victoria-Sheet_29": -153687515
+      "animaci\xF3n victoria-Sheet_3": 1403562039
+      "animaci\xF3n victoria-Sheet_30": 400823155
+      "animaci\xF3n victoria-Sheet_31": -538340179
+      "animaci\xF3n victoria-Sheet_32": 192028040
+      "animaci\xF3n victoria-Sheet_33": 1571126317
+      "animaci\xF3n victoria-Sheet_34": 1057512965
+      "animaci\xF3n victoria-Sheet_35": -448017341
+      "animaci\xF3n victoria-Sheet_36": -1657321996
+      "animaci\xF3n victoria-Sheet_37": -1158816941
+      "animaci\xF3n victoria-Sheet_38": 438444699
+      "animaci\xF3n victoria-Sheet_39": -694012839
+      "animaci\xF3n victoria-Sheet_4": -1912318706
+      "animaci\xF3n victoria-Sheet_40": 1463727965
+      "animaci\xF3n victoria-Sheet_41": 218432704
+      "animaci\xF3n victoria-Sheet_42": -973383569
+      "animaci\xF3n victoria-Sheet_43": -1040480387
+      "animaci\xF3n victoria-Sheet_44": 611290326
+      "animaci\xF3n victoria-Sheet_45": 460661678
+      "animaci\xF3n victoria-Sheet_46": -1444909364
+      "animaci\xF3n victoria-Sheet_47": -1324783268
+      "animaci\xF3n victoria-Sheet_48": -1322643294
+      "animaci\xF3n victoria-Sheet_49": 843825807
+      "animaci\xF3n victoria-Sheet_5": -995378651
+      "animaci\xF3n victoria-Sheet_50": 510987855
+      "animaci\xF3n victoria-Sheet_51": -261421566
+      "animaci\xF3n victoria-Sheet_52": 562949911
+      "animaci\xF3n victoria-Sheet_53": 573945651
+      "animaci\xF3n victoria-Sheet_54": -130814685
+      "animaci\xF3n victoria-Sheet_55": 2054332874
+      "animaci\xF3n victoria-Sheet_56": -54923256
+      "animaci\xF3n victoria-Sheet_57": -88159402
+      "animaci\xF3n victoria-Sheet_58": -355508244
+      "animaci\xF3n victoria-Sheet_6": -901213380
+      "animaci\xF3n victoria-Sheet_7": 50401219
+      "animaci\xF3n victoria-Sheet_8": -1198736581
+      "animaci\xF3n victoria-Sheet_9": -722660427
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

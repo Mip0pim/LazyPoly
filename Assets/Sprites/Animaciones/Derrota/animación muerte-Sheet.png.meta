@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -75,7 +75,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -105,7 +105,7 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 9145
+        width: 155
         height: 129
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -121,11 +121,1287 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_1"
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf09279a21b817a4cbca44efd26748e3
+      internalID: -755972516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_2"
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5fa283bc5beb584ea02381c15ad0393
+      internalID: 1358640925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_3"
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31e22832bd2d0a9418b77b03e36dad89
+      internalID: -667521881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_4"
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 431b8e7bc1fb4614ea90c7c1634409b2
+      internalID: -424552632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_5"
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97b24218bdd6d534984db1a107d005d3
+      internalID: 1661090259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_6"
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 964e4c493f842e04e9e72119ec4d4a57
+      internalID: -1209194626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_7"
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3dae4effe857304bbb4613914226172
+      internalID: -726439177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_8"
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 045ba18bb4d6adb499c0c77539f2dc5f
+      internalID: 1901622541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_9"
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b31a1c7fd76d98a4fb71cb1a2a63a5a1
+      internalID: 319222595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_10"
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa0234611b0f65e4196a4d4b2f835593
+      internalID: -527255155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_11"
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 663daa3bdc5a8d04fa63732a000660b2
+      internalID: 580686472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_12"
+      rect:
+        serializedVersion: 2
+        x: 1860
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3fbeefb80749f548b6b0c0d9cc96712
+      internalID: 486447208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_13"
+      rect:
+        serializedVersion: 2
+        x: 2015
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a95b341051a9c2245a23600b4212e09d
+      internalID: -2038375934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_14"
+      rect:
+        serializedVersion: 2
+        x: 2170
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9706a0e4bad85ea4cbe30969af5ee1d3
+      internalID: 989781368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_15"
+      rect:
+        serializedVersion: 2
+        x: 2325
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cabfae52897ff049afee2a85afa50d6
+      internalID: -1202638920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_16"
+      rect:
+        serializedVersion: 2
+        x: 2480
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab8ae6e2e37984e4e830e92f858f3278
+      internalID: 1681774194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_17"
+      rect:
+        serializedVersion: 2
+        x: 2635
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00015b8bee1b20c4ab1576c87d1ad8f2
+      internalID: -18453397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_18"
+      rect:
+        serializedVersion: 2
+        x: 2790
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a76f6d78ee5ac884ba528a5421aa6ab0
+      internalID: -37970615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_19"
+      rect:
+        serializedVersion: 2
+        x: 2945
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b32164a95398874aaac0066d19c6779
+      internalID: -370044037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_20"
+      rect:
+        serializedVersion: 2
+        x: 3100
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c04f67c808fcd2498f63e6a754c9630
+      internalID: -198050297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_21"
+      rect:
+        serializedVersion: 2
+        x: 3255
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd7395b9c11edcf4abfab1e214b13cca
+      internalID: 1737853443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_22"
+      rect:
+        serializedVersion: 2
+        x: 3410
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cecbe7e7eb14e849ba56e82cd7a8d24
+      internalID: 1610851616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_23"
+      rect:
+        serializedVersion: 2
+        x: 3565
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02634106c727a2e4e9a59bb1b65f44de
+      internalID: 1703832929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_24"
+      rect:
+        serializedVersion: 2
+        x: 3720
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9b40066b1afbe94791436c1cd9b0dfa
+      internalID: 2106364518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_25"
+      rect:
+        serializedVersion: 2
+        x: 3875
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db0b9ffec9fe7f84fac0651380447491
+      internalID: 1434700062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_26"
+      rect:
+        serializedVersion: 2
+        x: 4030
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75d90103af58fc340b7368501eaf1350
+      internalID: 1872942184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_27"
+      rect:
+        serializedVersion: 2
+        x: 4185
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1183aee3d11b22e428e9b36763ef296c
+      internalID: -1262219540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_28"
+      rect:
+        serializedVersion: 2
+        x: 4340
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63cbe2319af673e4284815a6664e9a4b
+      internalID: 199331571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_29"
+      rect:
+        serializedVersion: 2
+        x: 4495
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c8bcd2d963fadb4da662c76422c97d8
+      internalID: 2098569513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_30"
+      rect:
+        serializedVersion: 2
+        x: 4650
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c65b4abe5219ed04383adc7d3a5a4260
+      internalID: 86515309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_31"
+      rect:
+        serializedVersion: 2
+        x: 4805
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8121e61f3525576409d747b5de2e6455
+      internalID: -1407817442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_32"
+      rect:
+        serializedVersion: 2
+        x: 4960
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f41a5c3412660664fb9532212e7f252a
+      internalID: 1640914083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_33"
+      rect:
+        serializedVersion: 2
+        x: 5115
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c741c0349e9c9694398b3112ac67715e
+      internalID: -359959040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_34"
+      rect:
+        serializedVersion: 2
+        x: 5270
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fbde3d156eda234180161b87604b45b
+      internalID: -487383832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_35"
+      rect:
+        serializedVersion: 2
+        x: 5425
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93742f724ca671e48a97743ea9e5b2e7
+      internalID: 691469403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_36"
+      rect:
+        serializedVersion: 2
+        x: 5580
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b9e6e0cff8389d45bd0b0e52c4ab34e
+      internalID: 374018748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_37"
+      rect:
+        serializedVersion: 2
+        x: 5735
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b2a2a64d5c08674ebd635b318fd1106
+      internalID: 1709175632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_38"
+      rect:
+        serializedVersion: 2
+        x: 5890
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a910d50457d5a2418082cbf316e134c
+      internalID: -1503573070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_39"
+      rect:
+        serializedVersion: 2
+        x: 6045
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94a953b1c30d4b0439f27a9113004f7a
+      internalID: -239973089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_40"
+      rect:
+        serializedVersion: 2
+        x: 6200
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb70042dcaab5dd459d99bcc8cb8487b
+      internalID: 1721834630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_41"
+      rect:
+        serializedVersion: 2
+        x: 6355
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d54fad36f010da48ad514942490ae2d
+      internalID: -1963909671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_42"
+      rect:
+        serializedVersion: 2
+        x: 6510
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6999a949b9fef95439a984404cd7e2e5
+      internalID: -366722066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_43"
+      rect:
+        serializedVersion: 2
+        x: 6665
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca83968af6ac866469dc44f1f36137c7
+      internalID: -190413422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_44"
+      rect:
+        serializedVersion: 2
+        x: 6820
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f16e32248ce92e4bb251837cf619b62
+      internalID: -1138332700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_45"
+      rect:
+        serializedVersion: 2
+        x: 6975
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90bdea3db8749314082f5e58509f1d27
+      internalID: 1928519083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_46"
+      rect:
+        serializedVersion: 2
+        x: 7130
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddd9efce4f3b7fd489d8977bc2a19ccf
+      internalID: 1382248849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_47"
+      rect:
+        serializedVersion: 2
+        x: 7285
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e90b1b6621ff2124bae65d96056e94e4
+      internalID: 355976243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_48"
+      rect:
+        serializedVersion: 2
+        x: 7440
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1ba5acfbbe9a5d44ae71b673679d2bc
+      internalID: 2115197317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_49"
+      rect:
+        serializedVersion: 2
+        x: 7595
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7392315120dc50340b3257f9eeeb53e3
+      internalID: -1315278929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_50"
+      rect:
+        serializedVersion: 2
+        x: 7750
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e9897fb54b578348b6a912a8c6da6d7
+      internalID: -201013355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_51"
+      rect:
+        serializedVersion: 2
+        x: 7905
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f61a1b3d29cc1848a80938b790771e6
+      internalID: 495981578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_52"
+      rect:
+        serializedVersion: 2
+        x: 8060
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9b298e9c88bbfb4eae20f923ed7cca5
+      internalID: -2113083472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_53"
+      rect:
+        serializedVersion: 2
+        x: 8215
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49b23aefc2ce76f4d9a853cefa494a6b
+      internalID: 1560357438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_54"
+      rect:
+        serializedVersion: 2
+        x: 8370
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06a03dcccb9ae3244ab738549d31f652
+      internalID: 1400466865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_55"
+      rect:
+        serializedVersion: 2
+        x: 8525
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 417c3a49e61a7fb4bb5f10907f11bd8e
+      internalID: -2037883022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_56"
+      rect:
+        serializedVersion: 2
+        x: 8680
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7eb7566b0ae7b634886f5d5b0b1a1427
+      internalID: 2118505435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_57"
+      rect:
+        serializedVersion: 2
+        x: 8835
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ca2c08eab157904b8e60c26a4ac1d05
+      internalID: -1510385310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n muerte-Sheet_58"
+      rect:
+        serializedVersion: 2
+        x: 8990
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65d31814caab2fe439bf85d0b96cce13
+      internalID: 2036860446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 40b288df2a17b7e47bec780eabb49972
     internalID: 0
     vertices: []
     indices: 
@@ -136,6 +1412,64 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       "animaci\xF3n muerte-Sheet_0": -743954694973849620
+      "animaci\xF3n muerte-Sheet_1": -755972516
+      "animaci\xF3n muerte-Sheet_10": -527255155
+      "animaci\xF3n muerte-Sheet_11": 580686472
+      "animaci\xF3n muerte-Sheet_12": 486447208
+      "animaci\xF3n muerte-Sheet_13": -2038375934
+      "animaci\xF3n muerte-Sheet_14": 989781368
+      "animaci\xF3n muerte-Sheet_15": -1202638920
+      "animaci\xF3n muerte-Sheet_16": 1681774194
+      "animaci\xF3n muerte-Sheet_17": -18453397
+      "animaci\xF3n muerte-Sheet_18": -37970615
+      "animaci\xF3n muerte-Sheet_19": -370044037
+      "animaci\xF3n muerte-Sheet_2": 1358640925
+      "animaci\xF3n muerte-Sheet_20": -198050297
+      "animaci\xF3n muerte-Sheet_21": 1737853443
+      "animaci\xF3n muerte-Sheet_22": 1610851616
+      "animaci\xF3n muerte-Sheet_23": 1703832929
+      "animaci\xF3n muerte-Sheet_24": 2106364518
+      "animaci\xF3n muerte-Sheet_25": 1434700062
+      "animaci\xF3n muerte-Sheet_26": 1872942184
+      "animaci\xF3n muerte-Sheet_27": -1262219540
+      "animaci\xF3n muerte-Sheet_28": 199331571
+      "animaci\xF3n muerte-Sheet_29": 2098569513
+      "animaci\xF3n muerte-Sheet_3": -667521881
+      "animaci\xF3n muerte-Sheet_30": 86515309
+      "animaci\xF3n muerte-Sheet_31": -1407817442
+      "animaci\xF3n muerte-Sheet_32": 1640914083
+      "animaci\xF3n muerte-Sheet_33": -359959040
+      "animaci\xF3n muerte-Sheet_34": -487383832
+      "animaci\xF3n muerte-Sheet_35": 691469403
+      "animaci\xF3n muerte-Sheet_36": 374018748
+      "animaci\xF3n muerte-Sheet_37": 1709175632
+      "animaci\xF3n muerte-Sheet_38": -1503573070
+      "animaci\xF3n muerte-Sheet_39": -239973089
+      "animaci\xF3n muerte-Sheet_4": -424552632
+      "animaci\xF3n muerte-Sheet_40": 1721834630
+      "animaci\xF3n muerte-Sheet_41": -1963909671
+      "animaci\xF3n muerte-Sheet_42": -366722066
+      "animaci\xF3n muerte-Sheet_43": -190413422
+      "animaci\xF3n muerte-Sheet_44": -1138332700
+      "animaci\xF3n muerte-Sheet_45": 1928519083
+      "animaci\xF3n muerte-Sheet_46": 1382248849
+      "animaci\xF3n muerte-Sheet_47": 355976243
+      "animaci\xF3n muerte-Sheet_48": 2115197317
+      "animaci\xF3n muerte-Sheet_49": -1315278929
+      "animaci\xF3n muerte-Sheet_5": 1661090259
+      "animaci\xF3n muerte-Sheet_50": -201013355
+      "animaci\xF3n muerte-Sheet_51": 495981578
+      "animaci\xF3n muerte-Sheet_52": -2113083472
+      "animaci\xF3n muerte-Sheet_53": 1560357438
+      "animaci\xF3n muerte-Sheet_54": 1400466865
+      "animaci\xF3n muerte-Sheet_55": -2037883022
+      "animaci\xF3n muerte-Sheet_56": 2118505435
+      "animaci\xF3n muerte-Sheet_57": -1510385310
+      "animaci\xF3n muerte-Sheet_58": 2036860446
+      "animaci\xF3n muerte-Sheet_6": -1209194626
+      "animaci\xF3n muerte-Sheet_7": -726439177
+      "animaci\xF3n muerte-Sheet_8": 1901622541
+      "animaci\xF3n muerte-Sheet_9": 319222595
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

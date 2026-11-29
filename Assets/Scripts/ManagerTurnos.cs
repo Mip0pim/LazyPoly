@@ -2,11 +2,13 @@ using System.Collections;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+using static UnityEngine.Rendering.DebugUI;
 
 public class ManagerTurnos : MonoBehaviour
 {
     [Header("Players")]
     public APlayer[] players;
+    public Animator[] animators;
     [SerializeField] private int turno;
     [Header("UI")]
     public TextMeshProUGUI nombreJugador;
@@ -16,15 +18,17 @@ public class ManagerTurnos : MonoBehaviour
 
 
     private APlayer player;
-
+    public int bote = 0;
     private Coroutine turnoCoroutine;
-    public bool parado; 
+    public bool parado;
+    private Casilla[] tablero;
 
     private void Awake()
     {
         turno = 0;// por defecto creo que es 0 pero para estar seguros
         player = players[0];
         parado = false;
+        tablero = GameObject.FindWithTag("Tablero").GetComponent<Tablero>().GetTablero();
     }
 
 
@@ -43,22 +47,44 @@ public class ManagerTurnos : MonoBehaviour
     {
 
             //setup
-            player = players[id];
-            UpdateUIPlayer();
+        player = players[id];
+        UpdateUIPlayer();
 
-            player.OnStartTurn();//comienza el turno
+        player.OnStartTurn();//comienza el turno
 
-            if (!parado) yield return StartCoroutine(player.TirarDado());//tira el dado
-            int dado = player.numeroDado;
-            yield return new WaitForSeconds(0.2f);//espera un poco
-            yield return StartCoroutine(player.Mover(dado));//muevete
-            player.OnFinishTurn();//ternima el turno
+        if (!parado) yield return StartCoroutine(player.TirarDado());//tira el dado
+        int dado = player.numeroDado;
+        yield return new WaitForSeconds(0.2f);//espera un poco
+        yield return StartCoroutine(player.Mover(dado));//muevete
+        player.OnFinishTurn();//ternima el turno
+        if (player.xp == 0 && player.level == 1)// nivel minimo y 0 de xp, pierde
+        {
+            QuitarPropiedades(players[turno].playerId);
+            players[turno] = null;//null equivale a sacarle de la partida
+        }
 
-            // siguiente jugador
+        // siguiente jugador
+        NextPlayer();
+
+    }
+    private void QuitarPropiedades(int id)
+    {
+        foreach (Casilla c in tablero)
+        {
+            if (c.jugadorQuePertenece == id) c.jugadorQuePertenece = -1; 
+        }
+        animators[id].SetTrigger("Derrota");
+    }
+    private void NextPlayer() 
+    {
+        int turnoActual = turno;
+        do
+        {
             turno++;
             turno %= players.Length;
-            turnoCoroutine = null;
-
+        }while (players[turno] == null);
+        if (turno == turnoActual) animators[players[turno].playerId].SetTrigger("Victoria"); ;
+        turnoCoroutine = null;
     }
 
     private void UpdateUIPlayer()
