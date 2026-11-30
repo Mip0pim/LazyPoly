@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -72,8 +72,8 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
+    maxTextureSize: 16384
+    resizeAlgorithm: 1
     textureFormat: -1
     textureCompression: 1
     compressionQuality: 50
@@ -105,7 +105,7 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 4700
+        width: 50
         height: 70
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -121,11 +121,2057 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_1"
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d6621a615f7cdc4db0c721b820ddbd1
+      internalID: 293185172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_2"
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f08d4182659cc1f438e47f34a6f2074c
+      internalID: 303158400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_3"
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9a36c0dc33755143ae76ca8c1b7393f
+      internalID: -2014818899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_4"
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b663546ca92e3e4e8321347bd5eca55
+      internalID: -1705360651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_5"
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0556dbc36679202479d6864c4045d743
+      internalID: -1312184367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_6"
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f618c5ff037fc0b4c9edf7d02e06a784
+      internalID: -1540409971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_7"
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6273079594a5d640a390e0aee4827a6
+      internalID: -1549861838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_8"
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24c327901dba4774fad4976e0e767fbd
+      internalID: -6231744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_9"
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64f4ef91e2a65084faa9238f25ec596a
+      internalID: 1103260305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_10"
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 868176a387926ea4dbf8cc44e8d3e927
+      internalID: -760409241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_11"
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53727731b56aa9a4d8fc5eeed0d959b2
+      internalID: 102204334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_12"
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3d513f7daa05204dbd560a5bafbda79
+      internalID: 1796412782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_13"
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c330f786591c0d43b52f2a3d191d744
+      internalID: 223253970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_14"
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 581dd109ea93c084084cf8ae72c75967
+      internalID: 1602966112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_15"
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a76ac07bb0fa6634d9159d5ff2aab4d3
+      internalID: 1515590583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_16"
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 461b1ca1e1970f344a11d9e0399cb194
+      internalID: -193754499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_17"
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 317d4a37aff7e474593ef86654406a20
+      internalID: -705384631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_18"
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27c96ff07289f044c99df3b593fd1888
+      internalID: 1891601832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_19"
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e3d532bc6c91a7458c8934130ca1098
+      internalID: -1720676784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_20"
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0251683cdd84e14dbfbfd9a3710b9ff
+      internalID: -25577568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_21"
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ad0d3d18a2a09a4ebc54293ae97b372
+      internalID: 809966105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_22"
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab40bd315c13d3345b37683136109a89
+      internalID: 618317573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_23"
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 018fb1a5bcf670041b5bb14a7c171157
+      internalID: -1297961391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_24"
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1721505910ca2a648b1610be10cd639c
+      internalID: -2083428827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_25"
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1956e3c6ac98bf44f81141c730ab90a8
+      internalID: -1256803369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_26"
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 727f196ac07765f409fb38e517b3ab65
+      internalID: -1822789714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_27"
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e125f1d1c9d0309468001b1233b366ce
+      internalID: 1237735159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_28"
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73834631a1730194c9a09d705dea39d7
+      internalID: 247737432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_29"
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ff979a957e07ec4e9823bfcbcd8f3cd
+      internalID: 282202968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_30"
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcd1226a513d637489a1aa17c8fe70dc
+      internalID: -781536882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_31"
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c53c2bfb91423d44acee985e68ad90f
+      internalID: 1791250212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_32"
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4a12c3544219ec4b9c69e1ee1900e4b
+      internalID: 1024707011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_33"
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43d38c5d37ec8c447b372e2488203727
+      internalID: 221468324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_34"
+      rect:
+        serializedVersion: 2
+        x: 1700
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23d36f0b2a9ad1244904ab47e6898576
+      internalID: -1812371838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_35"
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54f19612e65912f4d8c9398cc20a13f5
+      internalID: 625854714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_36"
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5016941a5410fe4459d233691a1f9f28
+      internalID: 1208480396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_37"
+      rect:
+        serializedVersion: 2
+        x: 1850
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70c350c2c79d7cb44a720b41fb1094bc
+      internalID: -209105684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_38"
+      rect:
+        serializedVersion: 2
+        x: 1900
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d01afa06d6bf5ac4fb4e9ccc0f58dab8
+      internalID: 2127226943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_39"
+      rect:
+        serializedVersion: 2
+        x: 1950
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 171c1dc3aeba9d54eb56816588b16c92
+      internalID: 1890359513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_40"
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 280f0bed8c5b2124f800dde0b4c38dc1
+      internalID: -42261846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_41"
+      rect:
+        serializedVersion: 2
+        x: 2050
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bd072e175392444690f62117a1de761
+      internalID: -1317520210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_42"
+      rect:
+        serializedVersion: 2
+        x: 2100
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00f00c9cddff5284f88abf5776958a6f
+      internalID: -1741927207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_43"
+      rect:
+        serializedVersion: 2
+        x: 2150
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a0f47b98330cb7438cc10fed2310ed1
+      internalID: -2128236908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_44"
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f019cc90ed63db8479e411e119ee5d6e
+      internalID: -2102495609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_45"
+      rect:
+        serializedVersion: 2
+        x: 2250
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a431c2658832f18438e37e9b055a937f
+      internalID: 1196409757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_46"
+      rect:
+        serializedVersion: 2
+        x: 2300
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d255dcef154ba240a9c1f3952247ad8
+      internalID: 1430279035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_47"
+      rect:
+        serializedVersion: 2
+        x: 2350
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea967eb6b7b98f3469f5471032c19644
+      internalID: -1781435408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_48"
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e4a033a9a9637f4ab0068460fba3f56
+      internalID: -1307520242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_49"
+      rect:
+        serializedVersion: 2
+        x: 2450
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58a73b816d7da5e49af859baf7897d4e
+      internalID: 2052146149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_50"
+      rect:
+        serializedVersion: 2
+        x: 2500
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f51456e3a7b3304c9e34e1be0387252
+      internalID: 1776663132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_51"
+      rect:
+        serializedVersion: 2
+        x: 2550
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62f963bd19e00bb4ea2880bdb1052386
+      internalID: 851965218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_52"
+      rect:
+        serializedVersion: 2
+        x: 2600
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30e632fd1817ae64eb286f6a2c331348
+      internalID: 158144722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_53"
+      rect:
+        serializedVersion: 2
+        x: 2650
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50c3c038a09388c42a7d76d89bcc6bc3
+      internalID: 1403450544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_54"
+      rect:
+        serializedVersion: 2
+        x: 2700
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c7b8507885187c4cadee75fc77c65e2
+      internalID: -425388878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_55"
+      rect:
+        serializedVersion: 2
+        x: 2750
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65cc32d3008db8e4783a6ebbac9e3074
+      internalID: 393337863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_56"
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c4b83c2ccd55824fa825653e69c0ed7
+      internalID: 475592544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_57"
+      rect:
+        serializedVersion: 2
+        x: 2850
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e89bfc482c1647a4292de2ec45f5766d
+      internalID: 1047624234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_58"
+      rect:
+        serializedVersion: 2
+        x: 2900
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95c7fd3d688a1d340aae1f03148deb50
+      internalID: -1521899494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_59"
+      rect:
+        serializedVersion: 2
+        x: 2950
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1253791d65da2ac4e8fb421db88aa0c9
+      internalID: -1793781898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_60"
+      rect:
+        serializedVersion: 2
+        x: 3000
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6be0df5f109861c44807f200c5f8cea3
+      internalID: -1278280681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_61"
+      rect:
+        serializedVersion: 2
+        x: 3050
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b7a23e8636e5fd498ba8d56b98746dc
+      internalID: -36740559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_62"
+      rect:
+        serializedVersion: 2
+        x: 3100
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44e7d41969163c94eaef16fced08dda0
+      internalID: 313264666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_63"
+      rect:
+        serializedVersion: 2
+        x: 3150
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 410294e12cf6bf840b598256574296c5
+      internalID: 476291283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_64"
+      rect:
+        serializedVersion: 2
+        x: 3200
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecac2848e1efa3940bc438ae55d71cf1
+      internalID: -133626419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_65"
+      rect:
+        serializedVersion: 2
+        x: 3250
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d7946c9633bfd6488ff2c8a156abe2d
+      internalID: -1463291253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_66"
+      rect:
+        serializedVersion: 2
+        x: 3300
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17a70f03b7185684eb7c87d317c5588e
+      internalID: -98728703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_67"
+      rect:
+        serializedVersion: 2
+        x: 3350
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85931efe3ad372344a974de043205055
+      internalID: -180277429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_68"
+      rect:
+        serializedVersion: 2
+        x: 3400
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52d74192fd017f243b396bb081222185
+      internalID: 838890889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_69"
+      rect:
+        serializedVersion: 2
+        x: 3450
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98cdca9a0d31e2342a06221ef743bae1
+      internalID: 1411494296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_70"
+      rect:
+        serializedVersion: 2
+        x: 3500
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca23cfc17bc1de84fa0757c56d51aa03
+      internalID: -1879607050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_71"
+      rect:
+        serializedVersion: 2
+        x: 3550
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9fd952aa44e78d4d970c0431653dbd9
+      internalID: 1865914284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_72"
+      rect:
+        serializedVersion: 2
+        x: 3600
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0e554e8540aeb045bedcca1ab8fda64
+      internalID: 1229520620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_73"
+      rect:
+        serializedVersion: 2
+        x: 3650
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f66b96564df46a498834a4a604041de
+      internalID: 1779725624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_74"
+      rect:
+        serializedVersion: 2
+        x: 3700
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17c37743fd56fe047a182794aafd4671
+      internalID: 2125228051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_75"
+      rect:
+        serializedVersion: 2
+        x: 3750
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf21757f127cd3d4ab9802379cbb1122
+      internalID: 1589272030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_76"
+      rect:
+        serializedVersion: 2
+        x: 3800
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3b4fb488afa5594daf7e7d12f3ba7ad
+      internalID: -840555464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_77"
+      rect:
+        serializedVersion: 2
+        x: 3850
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 008d66352c4b04244a3f250cb221825a
+      internalID: 1468731469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_78"
+      rect:
+        serializedVersion: 2
+        x: 3900
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e01acecef6c4bf444bc9325b2329a8a9
+      internalID: 210898895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_79"
+      rect:
+        serializedVersion: 2
+        x: 3950
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 337b2ce292bfb6e4b8c7ddd003850a5c
+      internalID: 1694257529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_80"
+      rect:
+        serializedVersion: 2
+        x: 4000
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8dcfb303d10c8440a89ebb38ee79167
+      internalID: 1659460482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_81"
+      rect:
+        serializedVersion: 2
+        x: 4050
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 906301ec2ebca3c4282b52c9966ea766
+      internalID: -549717252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_82"
+      rect:
+        serializedVersion: 2
+        x: 4100
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3050be954ead0534d88afc6c71e6c668
+      internalID: 1779376245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_83"
+      rect:
+        serializedVersion: 2
+        x: 4150
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99278498053558444981b7ae1142a1cd
+      internalID: 261285840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_84"
+      rect:
+        serializedVersion: 2
+        x: 4200
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3efee5f9b6103aa4cb2edd5f3d79abb9
+      internalID: 1223878419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_85"
+      rect:
+        serializedVersion: 2
+        x: 4250
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ada6a471bd4da64789797ddce40b0ec
+      internalID: -84518201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_86"
+      rect:
+        serializedVersion: 2
+        x: 4300
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02f11aed383db0d49918bc85523b03b4
+      internalID: -1221391517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_87"
+      rect:
+        serializedVersion: 2
+        x: 4350
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a39ece5c9b86714e9a94a9ae3b42d97
+      internalID: -896785664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_88"
+      rect:
+        serializedVersion: 2
+        x: 4400
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5eaf84300534724fb97e8937a93c12a
+      internalID: 833120693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_89"
+      rect:
+        serializedVersion: 2
+        x: 4450
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c793eb5894efb5645a64e99dabd5bef2
+      internalID: 1697359534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_90"
+      rect:
+        serializedVersion: 2
+        x: 4500
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c184a606f790aa1418bd04beab6fe86f
+      internalID: -678029372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_91"
+      rect:
+        serializedVersion: 2
+        x: 4550
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f80f2a04eded46c4d811d73a87c8ebd0
+      internalID: 606007708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_92"
+      rect:
+        serializedVersion: 2
+        x: 4600
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 298627a0bc1ff554e8dd5b5da27299ca
+      internalID: 455610477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carta de suerte-Sheet_93"
+      rect:
+        serializedVersion: 2
+        x: 4650
+        y: 0
+        width: 50
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5cdadac6cf783742828e361e63d274d
+      internalID: -260511648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 82f10dba588eb4540862be1a28197ec6
     internalID: 0
     vertices: []
     indices: 
@@ -136,6 +2182,99 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       "animaci\xF3n carta de suerte-Sheet_0": 8465103750258049053
+      "animaci\xF3n carta de suerte-Sheet_1": 293185172
+      "animaci\xF3n carta de suerte-Sheet_10": -760409241
+      "animaci\xF3n carta de suerte-Sheet_11": 102204334
+      "animaci\xF3n carta de suerte-Sheet_12": 1796412782
+      "animaci\xF3n carta de suerte-Sheet_13": 223253970
+      "animaci\xF3n carta de suerte-Sheet_14": 1602966112
+      "animaci\xF3n carta de suerte-Sheet_15": 1515590583
+      "animaci\xF3n carta de suerte-Sheet_16": -193754499
+      "animaci\xF3n carta de suerte-Sheet_17": -705384631
+      "animaci\xF3n carta de suerte-Sheet_18": 1891601832
+      "animaci\xF3n carta de suerte-Sheet_19": -1720676784
+      "animaci\xF3n carta de suerte-Sheet_2": 303158400
+      "animaci\xF3n carta de suerte-Sheet_20": -25577568
+      "animaci\xF3n carta de suerte-Sheet_21": 809966105
+      "animaci\xF3n carta de suerte-Sheet_22": 618317573
+      "animaci\xF3n carta de suerte-Sheet_23": -1297961391
+      "animaci\xF3n carta de suerte-Sheet_24": -2083428827
+      "animaci\xF3n carta de suerte-Sheet_25": -1256803369
+      "animaci\xF3n carta de suerte-Sheet_26": -1822789714
+      "animaci\xF3n carta de suerte-Sheet_27": 1237735159
+      "animaci\xF3n carta de suerte-Sheet_28": 247737432
+      "animaci\xF3n carta de suerte-Sheet_29": 282202968
+      "animaci\xF3n carta de suerte-Sheet_3": -2014818899
+      "animaci\xF3n carta de suerte-Sheet_30": -781536882
+      "animaci\xF3n carta de suerte-Sheet_31": 1791250212
+      "animaci\xF3n carta de suerte-Sheet_32": 1024707011
+      "animaci\xF3n carta de suerte-Sheet_33": 221468324
+      "animaci\xF3n carta de suerte-Sheet_34": -1812371838
+      "animaci\xF3n carta de suerte-Sheet_35": 625854714
+      "animaci\xF3n carta de suerte-Sheet_36": 1208480396
+      "animaci\xF3n carta de suerte-Sheet_37": -209105684
+      "animaci\xF3n carta de suerte-Sheet_38": 2127226943
+      "animaci\xF3n carta de suerte-Sheet_39": 1890359513
+      "animaci\xF3n carta de suerte-Sheet_4": -1705360651
+      "animaci\xF3n carta de suerte-Sheet_40": -42261846
+      "animaci\xF3n carta de suerte-Sheet_41": -1317520210
+      "animaci\xF3n carta de suerte-Sheet_42": -1741927207
+      "animaci\xF3n carta de suerte-Sheet_43": -2128236908
+      "animaci\xF3n carta de suerte-Sheet_44": -2102495609
+      "animaci\xF3n carta de suerte-Sheet_45": 1196409757
+      "animaci\xF3n carta de suerte-Sheet_46": 1430279035
+      "animaci\xF3n carta de suerte-Sheet_47": -1781435408
+      "animaci\xF3n carta de suerte-Sheet_48": -1307520242
+      "animaci\xF3n carta de suerte-Sheet_49": 2052146149
+      "animaci\xF3n carta de suerte-Sheet_5": -1312184367
+      "animaci\xF3n carta de suerte-Sheet_50": 1776663132
+      "animaci\xF3n carta de suerte-Sheet_51": 851965218
+      "animaci\xF3n carta de suerte-Sheet_52": 158144722
+      "animaci\xF3n carta de suerte-Sheet_53": 1403450544
+      "animaci\xF3n carta de suerte-Sheet_54": -425388878
+      "animaci\xF3n carta de suerte-Sheet_55": 393337863
+      "animaci\xF3n carta de suerte-Sheet_56": 475592544
+      "animaci\xF3n carta de suerte-Sheet_57": 1047624234
+      "animaci\xF3n carta de suerte-Sheet_58": -1521899494
+      "animaci\xF3n carta de suerte-Sheet_59": -1793781898
+      "animaci\xF3n carta de suerte-Sheet_6": -1540409971
+      "animaci\xF3n carta de suerte-Sheet_60": -1278280681
+      "animaci\xF3n carta de suerte-Sheet_61": -36740559
+      "animaci\xF3n carta de suerte-Sheet_62": 313264666
+      "animaci\xF3n carta de suerte-Sheet_63": 476291283
+      "animaci\xF3n carta de suerte-Sheet_64": -133626419
+      "animaci\xF3n carta de suerte-Sheet_65": -1463291253
+      "animaci\xF3n carta de suerte-Sheet_66": -98728703
+      "animaci\xF3n carta de suerte-Sheet_67": -180277429
+      "animaci\xF3n carta de suerte-Sheet_68": 838890889
+      "animaci\xF3n carta de suerte-Sheet_69": 1411494296
+      "animaci\xF3n carta de suerte-Sheet_7": -1549861838
+      "animaci\xF3n carta de suerte-Sheet_70": -1879607050
+      "animaci\xF3n carta de suerte-Sheet_71": 1865914284
+      "animaci\xF3n carta de suerte-Sheet_72": 1229520620
+      "animaci\xF3n carta de suerte-Sheet_73": 1779725624
+      "animaci\xF3n carta de suerte-Sheet_74": 2125228051
+      "animaci\xF3n carta de suerte-Sheet_75": 1589272030
+      "animaci\xF3n carta de suerte-Sheet_76": -840555464
+      "animaci\xF3n carta de suerte-Sheet_77": 1468731469
+      "animaci\xF3n carta de suerte-Sheet_78": 210898895
+      "animaci\xF3n carta de suerte-Sheet_79": 1694257529
+      "animaci\xF3n carta de suerte-Sheet_8": -6231744
+      "animaci\xF3n carta de suerte-Sheet_80": 1659460482
+      "animaci\xF3n carta de suerte-Sheet_81": -549717252
+      "animaci\xF3n carta de suerte-Sheet_82": 1779376245
+      "animaci\xF3n carta de suerte-Sheet_83": 261285840
+      "animaci\xF3n carta de suerte-Sheet_84": 1223878419
+      "animaci\xF3n carta de suerte-Sheet_85": -84518201
+      "animaci\xF3n carta de suerte-Sheet_86": -1221391517
+      "animaci\xF3n carta de suerte-Sheet_87": -896785664
+      "animaci\xF3n carta de suerte-Sheet_88": 833120693
+      "animaci\xF3n carta de suerte-Sheet_89": 1697359534
+      "animaci\xF3n carta de suerte-Sheet_9": 1103260305
+      "animaci\xF3n carta de suerte-Sheet_90": -678029372
+      "animaci\xF3n carta de suerte-Sheet_91": 606007708
+      "animaci\xF3n carta de suerte-Sheet_92": 455610477
+      "animaci\xF3n carta de suerte-Sheet_93": -260511648
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

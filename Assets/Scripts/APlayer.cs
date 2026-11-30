@@ -33,6 +33,7 @@ public class APlayer : MonoBehaviour, IPlayer
     public TextMeshProUGUI textExperiencia;
     public TextMeshProUGUI textNivel;
 
+    public Animator animator; 
 
     private void Awake()
     {
@@ -194,6 +195,9 @@ public class APlayer : MonoBehaviour, IPlayer
 
     public IEnumerator IrCarcel()
     {
+        animator.Play("Carcel");
+        yield return new WaitForSeconds(5f);
+
         int casillaCarcel = System.Array.FindIndex(tablero, c => c.tipo == TipoCasilla.Carcel);
 
         if (casillaCarcel == -1)
@@ -213,6 +217,9 @@ public class APlayer : MonoBehaviour, IPlayer
 
     private IEnumerator IrInicio()
     {
+        animator.Play("Salida");
+        yield return new WaitForSeconds(6f);
+
         int casillaCarcel = System.Array.FindIndex(tablero, c => c.tipo == TipoCasilla.Inicio);
 
         if (casillaCarcel == -1)
@@ -276,6 +283,9 @@ public class APlayer : MonoBehaviour, IPlayer
 
     public IEnumerator RobarCartaSuerte()
     {
+        animator.Play("CartaSuerte");
+        yield return new WaitForSeconds(7f); 
+
         ManagerTurnos mt = GameObject.FindWithTag("ManagerTurnos").GetComponent<ManagerTurnos>();
         Carta cartaSuerte2 = GameObject.FindWithTag("CartaSuerteBD")?.GetComponent<CartasSuerte>().GetNextCard();
         if (cartaSuerte == null)

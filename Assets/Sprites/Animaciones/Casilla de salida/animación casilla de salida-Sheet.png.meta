@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -72,8 +72,8 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
+    maxTextureSize: 16384
+    resizeAlgorithm: 1
     textureFormat: -1
     textureCompression: 1
     compressionQuality: 50
@@ -105,7 +105,7 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 12555
+        width: 155
         height: 129
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -121,11 +121,1771 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_1"
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 409de9ce1b409f24a94fd158c159fa08
+      internalID: 1357275523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_2"
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7523100960ebe214e8b6cbcb57998c25
+      internalID: -1306789458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_3"
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fe5c647ba1686c4fbca0d9098da59ad
+      internalID: 443895813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_4"
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39993384381ef7c48912edd1f607bd29
+      internalID: 407799075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_5"
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e070058b754b424a818a3d39fe530cc
+      internalID: 567789243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_6"
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a8670d4b275aba4783c6fb390d6522b
+      internalID: 1404283452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_7"
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1c0c2fcf23a1a74f8f5018c60e82a46
+      internalID: -511103788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_8"
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91c2dcfdeb0d76d4da654283998dd2f8
+      internalID: 2081618291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_9"
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3573d08ef77513c4582e0680a420b4c6
+      internalID: -435958269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_10"
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73e028c45960eb24795c4318e31bdd04
+      internalID: -402650845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_11"
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c850448b5f10f7429102d0a49559bcf
+      internalID: -960737017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_12"
+      rect:
+        serializedVersion: 2
+        x: 1860
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95623ba1c4fd1ef42beb40e59a8cfc6e
+      internalID: -1694256142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_13"
+      rect:
+        serializedVersion: 2
+        x: 2015
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba51345e234692343a09955b2247167a
+      internalID: 2139181488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_14"
+      rect:
+        serializedVersion: 2
+        x: 2170
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e344ba4a15d24f847a0c24ec3e9abbca
+      internalID: -2113760033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_15"
+      rect:
+        serializedVersion: 2
+        x: 2325
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8d34ee71009c9b45a5ba0e6d14ec316
+      internalID: -1282285135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_16"
+      rect:
+        serializedVersion: 2
+        x: 2480
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2e8cb52f07b1db40b88c9ad23f69f3e
+      internalID: -515150188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_17"
+      rect:
+        serializedVersion: 2
+        x: 2635
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: add23cbc8a32b08488bd9952ddd484cc
+      internalID: -1314093201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_18"
+      rect:
+        serializedVersion: 2
+        x: 2790
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e17d999e7c681384f8b1453472d114d2
+      internalID: -2010120323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_19"
+      rect:
+        serializedVersion: 2
+        x: 2945
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef493da6d3eba494e9f17684a75404c4
+      internalID: 1985263607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_20"
+      rect:
+        serializedVersion: 2
+        x: 3100
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6cbad057ff4ffb44a21571606cfc053
+      internalID: 39356218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_21"
+      rect:
+        serializedVersion: 2
+        x: 3255
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fd302e9f9a69754badb63e58e683f9f
+      internalID: -1699995279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_22"
+      rect:
+        serializedVersion: 2
+        x: 3410
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 283adab95b56ce54c890c2d541c46820
+      internalID: -1236053961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_23"
+      rect:
+        serializedVersion: 2
+        x: 3565
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eec5cdc72dc623346bda011ff044b3bc
+      internalID: -1298991275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_24"
+      rect:
+        serializedVersion: 2
+        x: 3720
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a749c50c1ab017546923c8c5ba4119ec
+      internalID: -352725562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_25"
+      rect:
+        serializedVersion: 2
+        x: 3875
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94b347b8698999a49851cd5152fd5fe4
+      internalID: -131085613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_26"
+      rect:
+        serializedVersion: 2
+        x: 4030
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c8dc99cdc2a3044c8459e6cc2a11c42
+      internalID: 2118535289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_27"
+      rect:
+        serializedVersion: 2
+        x: 4185
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 398dde19529cc8349976aa7419f85503
+      internalID: 510359686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_28"
+      rect:
+        serializedVersion: 2
+        x: 4340
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb173b1931bcb304c9f8c0ce80963e6e
+      internalID: 1450889291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_29"
+      rect:
+        serializedVersion: 2
+        x: 4495
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87f92c4279c205842819f2c3a8d2b85a
+      internalID: -2140656057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_30"
+      rect:
+        serializedVersion: 2
+        x: 4650
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1d606b615062654e83730eec136dec5
+      internalID: 842392536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_31"
+      rect:
+        serializedVersion: 2
+        x: 4805
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 030d490935bfe2c48b1f58154e63d2ee
+      internalID: 40158103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_32"
+      rect:
+        serializedVersion: 2
+        x: 4960
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f56292db919f5d448209988103e26d0
+      internalID: 976543534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_33"
+      rect:
+        serializedVersion: 2
+        x: 5115
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5375a750e741fb848aa0585316eb6785
+      internalID: 56737230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_34"
+      rect:
+        serializedVersion: 2
+        x: 5270
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f6762f4e54713e4792ff3e4e22cb4e6
+      internalID: 1684438602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_35"
+      rect:
+        serializedVersion: 2
+        x: 5425
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83e7caa37612af84aab00e845a472f9b
+      internalID: -894698528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_36"
+      rect:
+        serializedVersion: 2
+        x: 5580
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b35b20cb0aeb75649ac1ec7d71e28a4f
+      internalID: 1151901221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_37"
+      rect:
+        serializedVersion: 2
+        x: 5735
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b6ec59ef72e49b4185f1bb8dea7b956
+      internalID: 1980867800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_38"
+      rect:
+        serializedVersion: 2
+        x: 5890
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f74b55771408f047af7586bbc93aef1
+      internalID: 412265421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_39"
+      rect:
+        serializedVersion: 2
+        x: 6045
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b2fec23f9af7964c9b05bb8b8e5cfc9
+      internalID: 1623270992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_40"
+      rect:
+        serializedVersion: 2
+        x: 6200
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf30f2ce8d7690242a982f2090b2a583
+      internalID: 1401082444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_41"
+      rect:
+        serializedVersion: 2
+        x: 6355
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cd52d23e78623648aca94fe16ce7539
+      internalID: 63524884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_42"
+      rect:
+        serializedVersion: 2
+        x: 6510
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e53b4fa1f9fd944fbc3593282c07439
+      internalID: 291462471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_43"
+      rect:
+        serializedVersion: 2
+        x: 6665
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfc9adb6da116b541ba63dbb38fdf5bc
+      internalID: -335456046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_44"
+      rect:
+        serializedVersion: 2
+        x: 6820
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ca36a16dcd787e41942fcaa80bd8ce6
+      internalID: -1642022881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_45"
+      rect:
+        serializedVersion: 2
+        x: 6975
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2d9814b415dd1d42a4ac2983a1a7e2d
+      internalID: 200844954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_46"
+      rect:
+        serializedVersion: 2
+        x: 7130
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79d8bcf5de5ae6f46b21b9ba80c90479
+      internalID: -1311197104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_47"
+      rect:
+        serializedVersion: 2
+        x: 7285
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4a67fc83bdee9c41b773c54670c65e8
+      internalID: -1095174372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_48"
+      rect:
+        serializedVersion: 2
+        x: 7440
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 153bbb5c9971bcf449fe026a3ac2e7d7
+      internalID: 1823964803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_49"
+      rect:
+        serializedVersion: 2
+        x: 7595
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31aa0866fb564394dbd77639ecb21eaa
+      internalID: 2099065823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_50"
+      rect:
+        serializedVersion: 2
+        x: 7750
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24ff8dece4651224db751f2469caf70b
+      internalID: 532177779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_51"
+      rect:
+        serializedVersion: 2
+        x: 7905
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c73292829b34cd4eb6ca59d275e7579
+      internalID: 410402038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_52"
+      rect:
+        serializedVersion: 2
+        x: 8060
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 131e3c2636948c740a1dab610a83bc8a
+      internalID: 420753614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_53"
+      rect:
+        serializedVersion: 2
+        x: 8215
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05913d521d227944e9223439e8b99185
+      internalID: 1449462969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_54"
+      rect:
+        serializedVersion: 2
+        x: 8370
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 281d10fe3c20628428568e4a450a8ac1
+      internalID: 78131215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_55"
+      rect:
+        serializedVersion: 2
+        x: 8525
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c9c70fade552034ca4927b1530e402a
+      internalID: 1362988529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_56"
+      rect:
+        serializedVersion: 2
+        x: 8680
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b24270017b24e1a47895b4cd755e04e5
+      internalID: 2062253412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_57"
+      rect:
+        serializedVersion: 2
+        x: 8835
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed8903ec0cc74424a9063602768b7d08
+      internalID: 724470051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_58"
+      rect:
+        serializedVersion: 2
+        x: 8990
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d89e71ad6db0a54a982efeaa3bac496
+      internalID: -253236316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_59"
+      rect:
+        serializedVersion: 2
+        x: 9145
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0d28d6e9af7d9742998c8bfbf3db911
+      internalID: 638574582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_60"
+      rect:
+        serializedVersion: 2
+        x: 9300
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25740d9da3cf44744a417120d1381d0e
+      internalID: 847994617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_61"
+      rect:
+        serializedVersion: 2
+        x: 9455
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7dc8bbd20e235484ea1d4926ae804f73
+      internalID: 959555271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_62"
+      rect:
+        serializedVersion: 2
+        x: 9610
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 596f93315045ea048b20151076548325
+      internalID: 1039920363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_63"
+      rect:
+        serializedVersion: 2
+        x: 9765
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56a6077785ba4714099858d228560c3c
+      internalID: 2008239923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_64"
+      rect:
+        serializedVersion: 2
+        x: 9920
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5397a2190314ec42a2c23d9326eef1a
+      internalID: -1341980497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_65"
+      rect:
+        serializedVersion: 2
+        x: 10075
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c20b715fcf9ff9c4781913d88f75b354
+      internalID: -592592157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_66"
+      rect:
+        serializedVersion: 2
+        x: 10230
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20851ca35a312aa47bd9191b3bff1c59
+      internalID: 540912135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_67"
+      rect:
+        serializedVersion: 2
+        x: 10385
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3f2a80ef778ee44289f616f99c14c98
+      internalID: -62576381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_68"
+      rect:
+        serializedVersion: 2
+        x: 10540
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a83b771d56e10be47af386b6c7a3d143
+      internalID: -856696304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_69"
+      rect:
+        serializedVersion: 2
+        x: 10695
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18ad194dd5a38314cb0a30829dce55d1
+      internalID: -1378370971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_70"
+      rect:
+        serializedVersion: 2
+        x: 10850
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fea1cdca123bb8b438b19423074d86b2
+      internalID: 969964981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_71"
+      rect:
+        serializedVersion: 2
+        x: 11005
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8a9d3b6df9177444bc60b699d98033b
+      internalID: -1093156542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_72"
+      rect:
+        serializedVersion: 2
+        x: 11160
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ada10da7b8a15ea43a9a4784755a313b
+      internalID: -280628231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_73"
+      rect:
+        serializedVersion: 2
+        x: 11315
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90c4cf7f617ec804bbec017b4056f272
+      internalID: 1242529416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_74"
+      rect:
+        serializedVersion: 2
+        x: 11470
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5952a1163143a4246afec94120c5da35
+      internalID: -779214962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_75"
+      rect:
+        serializedVersion: 2
+        x: 11625
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8b30d0ac9e95d24488170883fa015dc
+      internalID: -375999336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_76"
+      rect:
+        serializedVersion: 2
+        x: 11780
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8eac07d7687aa0c4b88c67da42ea984e
+      internalID: -1192443395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_77"
+      rect:
+        serializedVersion: 2
+        x: 11935
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c915c81638967d74a8a3cdce7731c2a4
+      internalID: 971156578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_78"
+      rect:
+        serializedVersion: 2
+        x: 12090
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f633c6b9a248024ba5ab457aded1156
+      internalID: 614910490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_79"
+      rect:
+        serializedVersion: 2
+        x: 12245
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50e82360fe991fb4e9ed17c5d9ff1bb1
+      internalID: 290834613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n casilla de salida-Sheet_80"
+      rect:
+        serializedVersion: 2
+        x: 12400
+        y: 0
+        width: 155
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ec4fe28b4fd8a94dbf6f89e3c90b990
+      internalID: 1677522932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 20109957632f7434795c94aabe5fbf33
     internalID: 0
     vertices: []
     indices: 
@@ -136,6 +1896,86 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       "animaci\xF3n casilla de salida-Sheet_0": 2476489343438111612
+      "animaci\xF3n casilla de salida-Sheet_1": 1357275523
+      "animaci\xF3n casilla de salida-Sheet_10": -402650845
+      "animaci\xF3n casilla de salida-Sheet_11": -960737017
+      "animaci\xF3n casilla de salida-Sheet_12": -1694256142
+      "animaci\xF3n casilla de salida-Sheet_13": 2139181488
+      "animaci\xF3n casilla de salida-Sheet_14": -2113760033
+      "animaci\xF3n casilla de salida-Sheet_15": -1282285135
+      "animaci\xF3n casilla de salida-Sheet_16": -515150188
+      "animaci\xF3n casilla de salida-Sheet_17": -1314093201
+      "animaci\xF3n casilla de salida-Sheet_18": -2010120323
+      "animaci\xF3n casilla de salida-Sheet_19": 1985263607
+      "animaci\xF3n casilla de salida-Sheet_2": -1306789458
+      "animaci\xF3n casilla de salida-Sheet_20": 39356218
+      "animaci\xF3n casilla de salida-Sheet_21": -1699995279
+      "animaci\xF3n casilla de salida-Sheet_22": -1236053961
+      "animaci\xF3n casilla de salida-Sheet_23": -1298991275
+      "animaci\xF3n casilla de salida-Sheet_24": -352725562
+      "animaci\xF3n casilla de salida-Sheet_25": -131085613
+      "animaci\xF3n casilla de salida-Sheet_26": 2118535289
+      "animaci\xF3n casilla de salida-Sheet_27": 510359686
+      "animaci\xF3n casilla de salida-Sheet_28": 1450889291
+      "animaci\xF3n casilla de salida-Sheet_29": -2140656057
+      "animaci\xF3n casilla de salida-Sheet_3": 443895813
+      "animaci\xF3n casilla de salida-Sheet_30": 842392536
+      "animaci\xF3n casilla de salida-Sheet_31": 40158103
+      "animaci\xF3n casilla de salida-Sheet_32": 976543534
+      "animaci\xF3n casilla de salida-Sheet_33": 56737230
+      "animaci\xF3n casilla de salida-Sheet_34": 1684438602
+      "animaci\xF3n casilla de salida-Sheet_35": -894698528
+      "animaci\xF3n casilla de salida-Sheet_36": 1151901221
+      "animaci\xF3n casilla de salida-Sheet_37": 1980867800
+      "animaci\xF3n casilla de salida-Sheet_38": 412265421
+      "animaci\xF3n casilla de salida-Sheet_39": 1623270992
+      "animaci\xF3n casilla de salida-Sheet_4": 407799075
+      "animaci\xF3n casilla de salida-Sheet_40": 1401082444
+      "animaci\xF3n casilla de salida-Sheet_41": 63524884
+      "animaci\xF3n casilla de salida-Sheet_42": 291462471
+      "animaci\xF3n casilla de salida-Sheet_43": -335456046
+      "animaci\xF3n casilla de salida-Sheet_44": -1642022881
+      "animaci\xF3n casilla de salida-Sheet_45": 200844954
+      "animaci\xF3n casilla de salida-Sheet_46": -1311197104
+      "animaci\xF3n casilla de salida-Sheet_47": -1095174372
+      "animaci\xF3n casilla de salida-Sheet_48": 1823964803
+      "animaci\xF3n casilla de salida-Sheet_49": 2099065823
+      "animaci\xF3n casilla de salida-Sheet_5": 567789243
+      "animaci\xF3n casilla de salida-Sheet_50": 532177779
+      "animaci\xF3n casilla de salida-Sheet_51": 410402038
+      "animaci\xF3n casilla de salida-Sheet_52": 420753614
+      "animaci\xF3n casilla de salida-Sheet_53": 1449462969
+      "animaci\xF3n casilla de salida-Sheet_54": 78131215
+      "animaci\xF3n casilla de salida-Sheet_55": 1362988529
+      "animaci\xF3n casilla de salida-Sheet_56": 2062253412
+      "animaci\xF3n casilla de salida-Sheet_57": 724470051
+      "animaci\xF3n casilla de salida-Sheet_58": -253236316
+      "animaci\xF3n casilla de salida-Sheet_59": 638574582
+      "animaci\xF3n casilla de salida-Sheet_6": 1404283452
+      "animaci\xF3n casilla de salida-Sheet_60": 847994617
+      "animaci\xF3n casilla de salida-Sheet_61": 959555271
+      "animaci\xF3n casilla de salida-Sheet_62": 1039920363
+      "animaci\xF3n casilla de salida-Sheet_63": 2008239923
+      "animaci\xF3n casilla de salida-Sheet_64": -1341980497
+      "animaci\xF3n casilla de salida-Sheet_65": -592592157
+      "animaci\xF3n casilla de salida-Sheet_66": 540912135
+      "animaci\xF3n casilla de salida-Sheet_67": -62576381
+      "animaci\xF3n casilla de salida-Sheet_68": -856696304
+      "animaci\xF3n casilla de salida-Sheet_69": -1378370971
+      "animaci\xF3n casilla de salida-Sheet_7": -511103788
+      "animaci\xF3n casilla de salida-Sheet_70": 969964981
+      "animaci\xF3n casilla de salida-Sheet_71": -1093156542
+      "animaci\xF3n casilla de salida-Sheet_72": -280628231
+      "animaci\xF3n casilla de salida-Sheet_73": 1242529416
+      "animaci\xF3n casilla de salida-Sheet_74": -779214962
+      "animaci\xF3n casilla de salida-Sheet_75": -375999336
+      "animaci\xF3n casilla de salida-Sheet_76": -1192443395
+      "animaci\xF3n casilla de salida-Sheet_77": 971156578
+      "animaci\xF3n casilla de salida-Sheet_78": 614910490
+      "animaci\xF3n casilla de salida-Sheet_79": 290834613
+      "animaci\xF3n casilla de salida-Sheet_8": 2081618291
+      "animaci\xF3n casilla de salida-Sheet_80": 1677522932
+      "animaci\xF3n casilla de salida-Sheet_9": -435958269
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
