@@ -1562,6 +1562,7 @@ GameObject:
   m_Component:
   - component: {fileID: 397347178}
   - component: {fileID: 397347177}
+  - component: {fileID: 397347179}
   m_Layer: 0
   m_Name: Tablero
   m_TagString: Untagged
@@ -1639,6 +1640,24 @@ Transform:
   m_Children: []
   m_Father: {fileID: 283319510}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &397347179
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 397347176}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 196031358f913534d8ee2e59e9b67e07, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tableroRenderer: {fileID: 397347177}
+  "dise\xF1os":
+  - {fileID: -2361214300683926790, guid: cc530e5c02e040042863924391b8aa36, type: 3}
+  - {fileID: -502352936030095820, guid: 507d14da62b39ff4a877a4725cf4b8b6, type: 3}
+  - {fileID: -556002517335794112, guid: 1fff630d0bed16e4bac64e0e08434bfe, type: 3}
+  - {fileID: -8446269446082322583, guid: 336682196c2d79240b8560baab776591, type: 3}
 --- !u!1 &437057826
 GameObject:
   m_ObjectHideFlags: 0

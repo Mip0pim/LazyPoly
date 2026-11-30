@@ -40,4 +40,12 @@ public class Botones : MonoBehaviour
         SceneManager.LoadScene(i); 
     }
 
+    public void ElegirTablero(int indice)
+    {
+        if (TableroManager.Instance != null)
+        {
+            TableroManager.Instance.CambiarIndice(indice);
+        }
+    }
+
 }
