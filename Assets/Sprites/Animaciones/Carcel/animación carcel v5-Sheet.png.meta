@@ -1,0 +1,1546 @@
+fileFormatVersion: 2
+guid: c53bc006bc3790a4e83baa7f6e021833
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1603052362128719180
+    second: "animaci\xF3n carcel v5-Sheet_0"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 1
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_0"
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b287f6be50d0c9e0800000000000000
+      internalID: -1603052362128719180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_1"
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b84c09e7918e4445977bcfb1dae1835
+      internalID: 1485046196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_2"
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b5ce9d51f2263246b3339639b03d870
+      internalID: 10656126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_3"
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed56b3b569ec5c74da4f043be6d52be1
+      internalID: -1968611593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_4"
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0aa8c2a6405dee547942597ead0b2e23
+      internalID: 1174551869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_5"
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43bd78f9540fe3d4b953c987468ba038
+      internalID: 1133506714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_6"
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a62ee9a9fc6d7d44db8d654d86e5f9ed
+      internalID: -1736103924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_7"
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1883db63a9a40a64cbb0aa400279e788
+      internalID: -1767108085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_8"
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 451fb9c12f01afe44bc3dcafee15fd47
+      internalID: 616985324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_9"
+      rect:
+        serializedVersion: 2
+        x: 2104
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1910092b472d2e4482645b364b43891
+      internalID: 963957574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_10"
+      rect:
+        serializedVersion: 2
+        x: 2336
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 586c86c743e64104fb84ab02397ee910
+      internalID: -1565020699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_11"
+      rect:
+        serializedVersion: 2
+        x: 2568
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ea1cbd36aa41a14f856eda2d61fe937
+      internalID: -1134811552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_12"
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52843330faff2704d809227bcd763971
+      internalID: 1100034531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_13"
+      rect:
+        serializedVersion: 2
+        x: 3032
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5423e833cb6c7040b25c250d0cf0d72
+      internalID: 1506675821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_14"
+      rect:
+        serializedVersion: 2
+        x: 3264
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fc392975d575bf478784896ccea6bd5
+      internalID: 1657107919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_15"
+      rect:
+        serializedVersion: 2
+        x: 3496
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8f5056a27eae5c459d4210da381c7d1
+      internalID: -1099619749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_16"
+      rect:
+        serializedVersion: 2
+        x: 3728
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c558b6894dead242952b9af26950d42
+      internalID: 1063609283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_17"
+      rect:
+        serializedVersion: 2
+        x: 3960
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9a4f36d31c496041869908a5afd6c8e
+      internalID: 569931513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_18"
+      rect:
+        serializedVersion: 2
+        x: 4192
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18552327251b5b843935414dc83d2c23
+      internalID: -603028916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_19"
+      rect:
+        serializedVersion: 2
+        x: 4424
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c9ddb1af1a9842409e355b49b8861ef
+      internalID: 1776436830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_20"
+      rect:
+        serializedVersion: 2
+        x: 4656
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e68523d01ce861c4086328b32e9ef78d
+      internalID: -573218803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_21"
+      rect:
+        serializedVersion: 2
+        x: 4888
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc96ec1f7e2faf543919351ca611901b
+      internalID: 1797315595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_22"
+      rect:
+        serializedVersion: 2
+        x: 5120
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cdbf42bf970913479dddf2200f2b123
+      internalID: -1459926028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_23"
+      rect:
+        serializedVersion: 2
+        x: 5352
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a95d668164a65c74092f7e45cea28c1b
+      internalID: -1363363352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_24"
+      rect:
+        serializedVersion: 2
+        x: 5584
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21b7248236da0794e8b0a905dd916514
+      internalID: -239808286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_25"
+      rect:
+        serializedVersion: 2
+        x: 5816
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec56bda291c0c3948bb6ac21170bd0ba
+      internalID: -963713234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_26"
+      rect:
+        serializedVersion: 2
+        x: 6048
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21869e06d49c80d42af0d013c9962f0b
+      internalID: -1797074791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_27"
+      rect:
+        serializedVersion: 2
+        x: 6280
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c273d11590cc9b4bb7400de8307e3fb
+      internalID: 1679402924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_28"
+      rect:
+        serializedVersion: 2
+        x: 6512
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92dac60426df7884f8b2042c681a8564
+      internalID: 1466026546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_29"
+      rect:
+        serializedVersion: 2
+        x: 6744
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bab7b76ad74261a4a9075a8c5e35e29a
+      internalID: -2019079147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_30"
+      rect:
+        serializedVersion: 2
+        x: 6976
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 431d8c9a21cbdb14abf22178cfafc26b
+      internalID: -1258619320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_31"
+      rect:
+        serializedVersion: 2
+        x: 7208
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89b22e07f920b664e98655251c2ffd45
+      internalID: 872463840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_32"
+      rect:
+        serializedVersion: 2
+        x: 7440
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acc2735c561eab54c86ff37149f0d8a4
+      internalID: -408931681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_33"
+      rect:
+        serializedVersion: 2
+        x: 7672
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48b5bf222bc29354392ab115130804dd
+      internalID: -1687149432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_34"
+      rect:
+        serializedVersion: 2
+        x: 7904
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e656e500807b4143b6c1fd26c696f34
+      internalID: -1437212146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_35"
+      rect:
+        serializedVersion: 2
+        x: 8136
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 802c153fec9b57a40af208caf3550134
+      internalID: 349154121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_36"
+      rect:
+        serializedVersion: 2
+        x: 8368
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bf1fecbc4a9f8b40a1de5b17550ebcf
+      internalID: -1761358741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_37"
+      rect:
+        serializedVersion: 2
+        x: 8600
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b40eab8d4eb81349ab4bf5e28a84ebb
+      internalID: -849800092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_38"
+      rect:
+        serializedVersion: 2
+        x: 8832
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a8f1f7fe7463084ab59573b797b909a
+      internalID: -1273330236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_39"
+      rect:
+        serializedVersion: 2
+        x: 9064
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc222dce4f7d7d645b764d4701de44cd
+      internalID: 1874837430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_40"
+      rect:
+        serializedVersion: 2
+        x: 9296
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1cb13e23331e5f4e8c62bfcc41f0a33
+      internalID: 1547796752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_41"
+      rect:
+        serializedVersion: 2
+        x: 9528
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1a71e71ac3d8db4b81237a1f2bcb9b6
+      internalID: -1025516903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_42"
+      rect:
+        serializedVersion: 2
+        x: 9760
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcf8f3e9666963442afd72b103f4ee83
+      internalID: -2100377961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_43"
+      rect:
+        serializedVersion: 2
+        x: 9992
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c4436e11bee04b4d83775ce99de5c06
+      internalID: -97652868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_44"
+      rect:
+        serializedVersion: 2
+        x: 10224
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6776e01af6601043805e592f31364f1
+      internalID: 956788812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_45"
+      rect:
+        serializedVersion: 2
+        x: 10456
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a75dc5d95ba2ac341aed536c8f4afe48
+      internalID: -709106102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_46"
+      rect:
+        serializedVersion: 2
+        x: 10688
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a35fb6a79c53c7f4ab4d9e60675579e9
+      internalID: 2091013879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_47"
+      rect:
+        serializedVersion: 2
+        x: 10920
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cf5376c8492c0f4b8eeac6bf7226f47
+      internalID: -1028467623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_48"
+      rect:
+        serializedVersion: 2
+        x: 11152
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d5a5a361c177f24dbec15c19dd95def
+      internalID: -173696135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_49"
+      rect:
+        serializedVersion: 2
+        x: 11384
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01e2bfbe0a2fc7d40804e16bad150233
+      internalID: -941449558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_50"
+      rect:
+        serializedVersion: 2
+        x: 11616
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ac7f8ea74df4ea47ad8970e856b2d18
+      internalID: -1461365304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_51"
+      rect:
+        serializedVersion: 2
+        x: 11848
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e30f01b2c1d7cdc4c9d00cffe8f3b4d2
+      internalID: -1444580840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_52"
+      rect:
+        serializedVersion: 2
+        x: 12080
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e30e11c7554a98f4da99260e88feedcb
+      internalID: 345520442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_53"
+      rect:
+        serializedVersion: 2
+        x: 12312
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbbaedcafe2a5cf41b7fba6330b02d06
+      internalID: 1990622074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_54"
+      rect:
+        serializedVersion: 2
+        x: 12544
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6401ddb63832ce748a372ff434db9d7b
+      internalID: -1743867570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_55"
+      rect:
+        serializedVersion: 2
+        x: 12776
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f997ae09fdd0cb4286ad7d941c30b33
+      internalID: 459589765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_56"
+      rect:
+        serializedVersion: 2
+        x: 13008
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 529bc9286327bb440b244a96ce4c5b93
+      internalID: -103151117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_57"
+      rect:
+        serializedVersion: 2
+        x: 13240
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5310b2b266e1b734983867fb12555b0e
+      internalID: 1798173403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_58"
+      rect:
+        serializedVersion: 2
+        x: 13472
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3de530d820320b84780ea060c5c22b90
+      internalID: 199618146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_59"
+      rect:
+        serializedVersion: 2
+        x: 13704
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3531b1704b296634f820e64e2da0f19e
+      internalID: -31706150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_60"
+      rect:
+        serializedVersion: 2
+        x: 13936
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e45c8f04cf213249bd407d517c8dfd2
+      internalID: -1709675931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "animaci\xF3n carcel v5-Sheet_61"
+      rect:
+        serializedVersion: 2
+        x: 14168
+        y: 0
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c7a577529ad8c940959aa21fdadcfbc
+      internalID: -424912237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e3d7e71c412f6e54c94a6f818f1b852e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "animaci\xF3n carcel v5-Sheet_0": -1603052362128719180
+      "animaci\xF3n carcel v5-Sheet_1": 1485046196
+      "animaci\xF3n carcel v5-Sheet_10": -1565020699
+      "animaci\xF3n carcel v5-Sheet_11": -1134811552
+      "animaci\xF3n carcel v5-Sheet_12": 1100034531
+      "animaci\xF3n carcel v5-Sheet_13": 1506675821
+      "animaci\xF3n carcel v5-Sheet_14": 1657107919
+      "animaci\xF3n carcel v5-Sheet_15": -1099619749
+      "animaci\xF3n carcel v5-Sheet_16": 1063609283
+      "animaci\xF3n carcel v5-Sheet_17": 569931513
+      "animaci\xF3n carcel v5-Sheet_18": -603028916
+      "animaci\xF3n carcel v5-Sheet_19": 1776436830
+      "animaci\xF3n carcel v5-Sheet_2": 10656126
+      "animaci\xF3n carcel v5-Sheet_20": -573218803
+      "animaci\xF3n carcel v5-Sheet_21": 1797315595
+      "animaci\xF3n carcel v5-Sheet_22": -1459926028
+      "animaci\xF3n carcel v5-Sheet_23": -1363363352
+      "animaci\xF3n carcel v5-Sheet_24": -239808286
+      "animaci\xF3n carcel v5-Sheet_25": -963713234
+      "animaci\xF3n carcel v5-Sheet_26": -1797074791
+      "animaci\xF3n carcel v5-Sheet_27": 1679402924
+      "animaci\xF3n carcel v5-Sheet_28": 1466026546
+      "animaci\xF3n carcel v5-Sheet_29": -2019079147
+      "animaci\xF3n carcel v5-Sheet_3": -1968611593
+      "animaci\xF3n carcel v5-Sheet_30": -1258619320
+      "animaci\xF3n carcel v5-Sheet_31": 872463840
+      "animaci\xF3n carcel v5-Sheet_32": -408931681
+      "animaci\xF3n carcel v5-Sheet_33": -1687149432
+      "animaci\xF3n carcel v5-Sheet_34": -1437212146
+      "animaci\xF3n carcel v5-Sheet_35": 349154121
+      "animaci\xF3n carcel v5-Sheet_36": -1761358741
+      "animaci\xF3n carcel v5-Sheet_37": -849800092
+      "animaci\xF3n carcel v5-Sheet_38": -1273330236
+      "animaci\xF3n carcel v5-Sheet_39": 1874837430
+      "animaci\xF3n carcel v5-Sheet_4": 1174551869
+      "animaci\xF3n carcel v5-Sheet_40": 1547796752
+      "animaci\xF3n carcel v5-Sheet_41": -1025516903
+      "animaci\xF3n carcel v5-Sheet_42": -2100377961
+      "animaci\xF3n carcel v5-Sheet_43": -97652868
+      "animaci\xF3n carcel v5-Sheet_44": 956788812
+      "animaci\xF3n carcel v5-Sheet_45": -709106102
+      "animaci\xF3n carcel v5-Sheet_46": 2091013879
+      "animaci\xF3n carcel v5-Sheet_47": -1028467623
+      "animaci\xF3n carcel v5-Sheet_48": -173696135
+      "animaci\xF3n carcel v5-Sheet_49": -941449558
+      "animaci\xF3n carcel v5-Sheet_5": 1133506714
+      "animaci\xF3n carcel v5-Sheet_50": -1461365304
+      "animaci\xF3n carcel v5-Sheet_51": -1444580840
+      "animaci\xF3n carcel v5-Sheet_52": 345520442
+      "animaci\xF3n carcel v5-Sheet_53": 1990622074
+      "animaci\xF3n carcel v5-Sheet_54": -1743867570
+      "animaci\xF3n carcel v5-Sheet_55": 459589765
+      "animaci\xF3n carcel v5-Sheet_56": -103151117
+      "animaci\xF3n carcel v5-Sheet_57": 1798173403
+      "animaci\xF3n carcel v5-Sheet_58": 199618146
+      "animaci\xF3n carcel v5-Sheet_59": -31706150
+      "animaci\xF3n carcel v5-Sheet_6": -1736103924
+      "animaci\xF3n carcel v5-Sheet_60": -1709675931
+      "animaci\xF3n carcel v5-Sheet_61": -424912237
+      "animaci\xF3n carcel v5-Sheet_7": -1767108085
+      "animaci\xF3n carcel v5-Sheet_8": 616985324
+      "animaci\xF3n carcel v5-Sheet_9": 963957574
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

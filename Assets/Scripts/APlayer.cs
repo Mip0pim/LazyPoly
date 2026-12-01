@@ -13,6 +13,7 @@ public class APlayer : MonoBehaviour, IPlayer
     private const float prevScale = 0.08f;// esta harcodeado, habra que cambiarlo
     public int numeroDado;
     private Casilla[] tablero;
+    public GameObject[] animCasillas;
     private int miCasilla = 0;
     [Header("XP stuff")]
     // valores para empezar con 500 de xp
@@ -106,8 +107,10 @@ public class APlayer : MonoBehaviour, IPlayer
 
     public IEnumerator AplicarEfectosDeCasilla()
     {
+
         if (tablero[miCasilla].tipo == TipoCasilla.ComparOvender)
         {
+            animCasillas[miCasilla].SetActive(true);
             Casilla casilla = tablero[miCasilla];
 
             if (casilla.nivelParaCompar <= level)
@@ -145,6 +148,7 @@ public class APlayer : MonoBehaviour, IPlayer
                     mt.players[casilla.jugadorQuePertenece].StartCoroutine(SumarXP(casilla.valorVenta));
                     yield return StartCoroutine(SumarXP(-casilla.valorVenta));
                 }
+                animCasillas[miCasilla].SetActive(false);
             }
             else
             {
@@ -195,7 +199,7 @@ public class APlayer : MonoBehaviour, IPlayer
 
     public IEnumerator IrCarcel()
     {
-        animator.Play("Carcel");
+        animator.SetTrigger("Carcel");
         yield return new WaitForSeconds(5f);
 
         int casillaCarcel = System.Array.FindIndex(tablero, c => c.tipo == TipoCasilla.Carcel);
@@ -217,7 +221,7 @@ public class APlayer : MonoBehaviour, IPlayer
 
     private IEnumerator IrInicio()
     {
-        animator.Play("Salida");
+        animator.SetTrigger("Salida");
         yield return new WaitForSeconds(6f);
 
         int casillaCarcel = System.Array.FindIndex(tablero, c => c.tipo == TipoCasilla.Inicio);
@@ -283,8 +287,8 @@ public class APlayer : MonoBehaviour, IPlayer
 
     public IEnumerator RobarCartaSuerte()
     {
-        animator.Play("CartaSuerte");
-        yield return new WaitForSeconds(7f); 
+        animator.SetTrigger("CartaSuerte");
+        yield return new WaitForSeconds(5f); 
 
         ManagerTurnos mt = GameObject.FindWithTag("ManagerTurnos").GetComponent<ManagerTurnos>();
         Carta cartaSuerte2 = GameObject.FindWithTag("CartaSuerteBD")?.GetComponent<CartasSuerte>().GetNextCard();
