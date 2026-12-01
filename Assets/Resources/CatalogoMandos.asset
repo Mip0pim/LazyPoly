@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c90788231fc4ef9a1ab7ce2d8eec877, type: 3}
+  m_Name: CatalogoMandos
+  m_EditorClassIdentifier: 
+  sets:
+  - nombre: Predefinido
+    mandos:
+    - {fileID: -525694797356929956, guid: 696b232a4aee87f408358a755992fdcf, type: 3}
+    - {fileID: -545143464756423201, guid: 643026f7ad10dbf4ba2330eb529d5b1e, type: 3}
+    - {fileID: -1910822500781767790, guid: f7daa3fc5b7caaa4787cfa02b038864d, type: 3}
+    - {fileID: -6342269900015786929, guid: ef719cc917a38bf49b4aa7bbcfe38929, type: 3}
+  - nombre: Minecraft
+    mandos:
+    - {fileID: 8491612373389255996, guid: 38b0d054eb3c1794aa157826f81132e6, type: 3}
+    - {fileID: -8163151148200571319, guid: 80246f025d2f1aa41bd1da0637bf1927, type: 3}
+    - {fileID: 3174343836237775522, guid: cbd8051d2bbbbc444a2603823262165e, type: 3}
+    - {fileID: -355640344385206443, guid: a73ef0d751239ce459b48a02bb845d81, type: 3}
+  - nombre: The Last of Us
+    mandos:
+    - {fileID: -4949043456508148525, guid: 7b0d673243514804ebbacfdfc1ac615c, type: 3}
+    - {fileID: -5257429994421864227, guid: 2ed3611ade1785f44b44967f6e723450, type: 3}
+    - {fileID: 6810716708743768527, guid: 43b2d5349260742439b9ee9d9d765567, type: 3}
+    - {fileID: -7363911858362047936, guid: 8017ca93e813bc345a7cf51c0b0133e8, type: 3}
+  - nombre: Tetris
+    mandos:
+    - {fileID: 521911793267000061, guid: e77589a22f24419469886e5de9bd8843, type: 3}
+    - {fileID: -2499789248236451193, guid: c4d27a7a227255b4e83e01faa6018e6a, type: 3}
+    - {fileID: -2246846462000982434, guid: 2823794416c8a2f4c978e2a583b39e01, type: 3}
+    - {fileID: -3822903121947566489, guid: 1f1f47eee50f6924480902a906d2c3ca, type: 3}

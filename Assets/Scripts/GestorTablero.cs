@@ -9,7 +9,8 @@ public class GestorTablero : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        indiceActual = TableroManager.Instance.Indice;
+        indiceActual = TableroManager.IndiceActual;
+        if (indiceActual < 0 || indiceActual >= diseños.Length) indiceActual = 0;
         tableroRenderer.sprite = diseños[indiceActual]; //Por defecto es el tablero de muchos juegos
     }
 
