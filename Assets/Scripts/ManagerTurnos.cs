@@ -22,6 +22,7 @@ public class ManagerTurnos : MonoBehaviour
     private Coroutine turnoCoroutine;
     public bool parado;
     private Casilla[] tablero;
+    private SpriteRenderer[] spriteRenderers;   
 
     private void Awake()
     {
@@ -29,6 +30,7 @@ public class ManagerTurnos : MonoBehaviour
         player = players[0];
         parado = false;
         tablero = GameObject.FindWithTag("Tablero").GetComponent<Tablero>().GetTablero();
+        spriteRenderers = GameObject.FindWithTag("Tablero").GetComponent<Tablero>().GetIconos();
     }
 
 
@@ -60,6 +62,7 @@ public class ManagerTurnos : MonoBehaviour
         if (player.xp == 0 && player.level == 1)// nivel minimo y 0 de xp, pierde
         {
             QuitarPropiedades(players[turno].playerId);
+            players[turno].gameObject.SetActive(false);//ocultales
             players[turno] = null;//null equivale a sacarle de la partida
         }
 
@@ -69,11 +72,16 @@ public class ManagerTurnos : MonoBehaviour
     }
     private void QuitarPropiedades(int id)
     {
-        foreach (Casilla c in tablero)
+        for (int i=0;i<tablero.Length;i++)
         {
-            if (c.jugadorQuePertenece == id) c.jugadorQuePertenece = -1; 
+            if (tablero[i].jugadorQuePertenece == id)
+            {
+                tablero[i].jugadorQuePertenece = -1;
+                spriteRenderers[i].sprite = null;
+            }
         }
         animators[id].SetTrigger("Derrota");
+
     }
     private void NextPlayer() 
     {

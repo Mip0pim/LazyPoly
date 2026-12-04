@@ -13,6 +13,7 @@ public class APlayer : MonoBehaviour, IPlayer
     private const float prevScale = 0.08f;// esta harcodeado, habra que cambiarlo
     public int numeroDado;
     private Casilla[] tablero;
+    private SpriteRenderer[] iconos;
     public GameObject[] animCasillas;
     private int miCasilla = 0;
     [Header("XP stuff")]
@@ -39,6 +40,7 @@ public class APlayer : MonoBehaviour, IPlayer
     private void Awake()
     {
         tablero = GameObject.FindWithTag("Tablero").GetComponent<Tablero>().GetTablero();
+        iconos = GameObject.FindWithTag("Tablero").GetComponent<Tablero>().GetIconos();
         if (tablero != null) transform.position = tablero[miCasilla].transform.position;//posicion inicial
         tablero[0].AddJugador(gameObject);
         CheckLevel();
@@ -125,6 +127,7 @@ public class APlayer : MonoBehaviour, IPlayer
                     if (cvUI.comprarOCancelar == 1)
                     {
                         tablero[miCasilla].jugadorQuePertenece = playerId;
+                        iconos[miCasilla].sprite = gameObject.GetComponent<SpriteRenderer>().sprite;
                         yield return StartCoroutine(SumarXP(-casilla.coste)); // compra
                     }
                 }
@@ -140,28 +143,21 @@ public class APlayer : MonoBehaviour, IPlayer
                         casilla.valorVenta = (int)(casilla.valorVenta * 1.5f);
                     }
                 }
-                else
-                {
-                    ManagerTurnos mt = GameObject.FindWithTag("ManagerTurnos").GetComponent<ManagerTurnos>();
-
-                    //mt.players[casilla.jugadorQuePertenece].xp += casilla.valorVenta;
-                    mt.players[casilla.jugadorQuePertenece].StartCoroutine(SumarXP(casilla.valorVenta));
-                    yield return StartCoroutine(SumarXP(-casilla.valorVenta));
-                }
-                animCasillas[miCasilla].SetActive(false);
+                
             }
-            else
-            {
+
                 if (casilla.jugadorQuePertenece != playerId && casilla.jugadorQuePertenece != -1)
                 {
                     ManagerTurnos mt = GameObject.FindWithTag("ManagerTurnos").GetComponent<ManagerTurnos>();
 
-                    //mt.players[casilla.jugadorQuePertenece].xp += casilla.valorVenta;
-                    mt.players[casilla.jugadorQuePertenece].StartCoroutine(SumarXP(casilla.valorVenta));
+                    mt.players[casilla.jugadorQuePertenece].xp += casilla.valorVenta;
+                    mt.players[casilla.jugadorQuePertenece].CheckLevel();
+                    //mt.players[casilla.jugadorQuePertenece].StartCoroutine(SumarXP(casilla.valorVenta));
                     yield return StartCoroutine(SumarXP(-casilla.valorVenta));
+                    Debug.Log("Ha caido en una casilla de otro juagdors");
                 }
-                Debug.Log("Jugador no tiene suficiente nivel para comprar");
-            }
+                
+            
         }
         else if (tablero[miCasilla].tipo == TipoCasilla.Inicio)
         {
@@ -184,15 +180,16 @@ public class APlayer : MonoBehaviour, IPlayer
         }
         else if (tablero[miCasilla].tipo == TipoCasilla.Bote)
         {
-            GanarBote();
+            yield return StartCoroutine(GanarBote());
         }
+        animCasillas[miCasilla].SetActive(false);
     }
 
 
-    public void GanarBote()
+    IEnumerator  GanarBote()
     {
         ManagerTurnos mt = GameObject.FindWithTag("ManagerTurnos").GetComponent<ManagerTurnos>();
-        StartCoroutine(SumarXP(mt.bote));
+        yield return StartCoroutine(SumarXP(mt.bote));
         mt.bote = 0;
         Debug.Log(playerName + " ha ganado el bote y ahora tiene " + xp + " de XP");
     }
@@ -203,7 +200,7 @@ public class APlayer : MonoBehaviour, IPlayer
         yield return new WaitForSeconds(5f);
 
         int casillaCarcel = System.Array.FindIndex(tablero, c => c.tipo == TipoCasilla.Carcel);
-
+        
         if (casillaCarcel == -1)
         {
             Debug.LogError("No se encontró ninguna casilla de Cárcel en el tablero.");
@@ -212,7 +209,7 @@ public class APlayer : MonoBehaviour, IPlayer
 
         // calcula los pasos siempre hacia adelante, dando la vuelta al tablero si es necesario
         int pasos = (casillaCarcel - miCasilla + tablero.Length) % tablero.Length;
-        yield return StartCoroutine(Mover(pasos));
+        yield return StartCoroutine(Mover(pasos, false));
 
         estaEnCarcel = true;
         Debug.Log(playerName + " ha ido a la cárcel");
@@ -238,7 +235,7 @@ public class APlayer : MonoBehaviour, IPlayer
     }
 
 
-    public IEnumerator Mover(int n)
+    public IEnumerator Mover(int n,bool ini = true)
     {
         if (!estaEnCarcel)
         {
@@ -255,7 +252,7 @@ public class APlayer : MonoBehaviour, IPlayer
                 sonidoMovimiento.Play();
 
                 transform.position = tablero[miCasilla].transform.position;
-                if (tablero[miCasilla].tipo == TipoCasilla.Inicio) yield return StartCoroutine(SumarXP(1000));
+                if (tablero[miCasilla].tipo == TipoCasilla.Inicio && ini) yield return StartCoroutine(SumarXP(1000));
                 yield return new WaitForSeconds(1f / n);
             }
 
