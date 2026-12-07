@@ -176,7 +176,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Tienda
+  m_text: "Personalizaci\xF3n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: dd92a00e2d692604d95cfa31b7ebff5c, type: 2}
   m_sharedMaterial: {fileID: -3405490182436465288, guid: dd92a00e2d692604d95cfa31b7ebff5c, type: 2}
@@ -433,7 +433,7 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 5005718927776467697, guid: 8a540b83e07c4ea43a50bf5b7ba893e8, type: 2}
-  m_audioClip: {fileID: 0}
+  m_audioClip: {fileID: 8300000, guid: ae61bd02d46211a43850de210ce659da, type: 3}
   m_Resource: {fileID: 8300000, guid: ae61bd02d46211a43850de210ce659da, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 1
@@ -1403,6 +1403,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   panelPausa: {fileID: 0}
   manager: {fileID: 0}
+  escalaTableroElegido: 1.15
+  colorTableroNoElegido: {r: 0.5, g: 0.5, b: 0.5, a: 1}
 --- !u!1 &1255288649
 GameObject:
   m_ObjectHideFlags: 0
@@ -1572,8 +1574,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 404, y: -243}
-  m_SizeDelta: {x: 172.3616, y: 59.1074}
+  m_AnchoredPosition: {x: 356, y: -280}
+  m_SizeDelta: {x: 259.7508, y: 59.1074}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1541437418
 MonoBehaviour:
@@ -1905,7 +1907,7 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 5005718927776467697, guid: 8a540b83e07c4ea43a50bf5b7ba893e8, type: 2}
-  m_audioClip: {fileID: 0}
+  m_audioClip: {fileID: 8300000, guid: ae61bd02d46211a43850de210ce659da, type: 3}
   m_Resource: {fileID: 8300000, guid: ae61bd02d46211a43850de210ce659da, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
