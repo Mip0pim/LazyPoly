@@ -44,6 +44,16 @@ public class APlayer : MonoBehaviour, IPlayer
         if (tablero != null) transform.position = tablero[miCasilla].transform.position;//posicion inicial
         tablero[0].AddJugador(gameObject);
         CheckLevel();
+
+
+        if(!string.IsNullOrEmpty(MenuNombres.nombresJugadores[playerId]))
+        {
+            playerName = MenuNombres.nombresJugadores[playerId];
+        }
+        else
+        {
+            playerName = "Jugador " + (playerId + 1);
+        }
     }
     private void CheckLevel()
     {
@@ -161,6 +171,7 @@ public class APlayer : MonoBehaviour, IPlayer
         }
         else if (tablero[miCasilla].tipo == TipoCasilla.Inicio)
         {
+            animator.SetTrigger("Salida");
             Debug.Log(playerName + " ha pasado por la casilla de inicio y ha ganado 1000 de XP");
             //yield return StartCoroutine(SumarXP(1000));
         }
